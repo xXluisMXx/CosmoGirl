@@ -1,0 +1,26 @@
+{
+    "shield": {
+        "name": "shield",
+        "display": "Escudo",
+        "precio": 1000,
+        "descripcion": "Evita que te roben durante 1 hora (usa /use shield).",
+        "effect": "shield",
+        "duration": 3600
+    },
+    "knife": {
+        "name": "knife",
+        "display": "Cuchillo",
+        "precio": 700,
+        "descripcion": "Aumenta la probabilidad de éxito al robar (+20%) durante 30 minutos.",
+        "effect": "rob_boost",
+        "duration": 1800,
+        "boost": 0.2
+    },
+    "alarm": {
+        "name": "alarm",
+        "display": "Alarma",
+        "precio": 400,
+        "descripcion": "Si alguien intenta robarte y falla, recibe una multa (50% del intento) al atacante.",
+        "effect": "alarm"
+    }
+}
